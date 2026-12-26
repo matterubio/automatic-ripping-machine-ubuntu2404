@@ -13,6 +13,7 @@ activemq-data/
 #   be found at https://github.com/github/gitignore/blob/main/Global/JetBrains.gitignore
 *.bk
 build/
+build-logs/
 build-logs/*
 # Byte-compiled / optimized / DLL files
 .cache
@@ -79,6 +80,7 @@ lib/
 lib64/
 local_settings.py
 *.log
+makemkv-lib/
 makemkv-lib/*
 *.manifest
 MANIFEST
@@ -184,4 +186,3 @@ venv.bak/
 # .vscode/
 .webassets-cache
 wheels/
-makemkv-lib/
